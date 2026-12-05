@@ -23,6 +23,10 @@
 ## Портфолио
 Примеры моих работ можно посмотреть в этом репозитории:
 *   [Блок «Преимущества компании»](https://github.com/megasanek87-crypto/my-portfolio/blob/main/index.html) — пример чистой семантической верстки.
+## 🔗 Посмотреть сайт вживую
+
+Демо-версия сверстанного блока доступна по ссылке:
+[Открыть демо-сайт](https://megasanek87-crypto.github.io/my-portfolio/)
 
 ## Связаться со мной
 Telegram: @Alexander_zaoksk
