@@ -80,13 +80,44 @@ body {
 
 /* АДАПТИВНОСТЬ для смартфонов */
 @media (max-width: 768px) {
-    .features-grid {
-        flex-direction: column;
+   @media (max-width: 768px) {
+    /* --- АДАПТИВ ДЛЯ ШАПКИ --- */
+    .header__container {
+        flex-direction: column; /* Ставим элементы друг под другом */
+        gap: 15px; /* Расстояние между логотипом, меню и кнопкой */
+        padding: 15px;
+        text-align: center; /* Центрируем всё содержимое */
     }
     
-    .section-title {
-        font-size: 2rem;
+    .menu__list {
+        justify-content: center; /* Центрируем меню */
+        gap: 10px; /* Уменьшаем расстояние между ссылками */
+        flex-wrap: wrap; /* Чтобы пункты не вылезали за край */
     }
+    
+    .menu__link {
+        font-size: 14px; /* Делаем шрифт поменьше */
+        padding: 5px 0;
+    }
+    
+    .btn--primary {
+        width: 100%; /* Кнопка занимает всю ширину блока */
+        max-width: 250px; /* Но не растягивается бесконечно */
+        margin: 0 auto; /* Центрируем саму кнопку */
+        box-sizing: border-box; /* Чтобы паддинги не вылезали за ширину */
+    }
+
+    /* --- АДАПТИВ ДЛЯ БЛОКА ПРЕИМУЩЕСТВ --- */
+    .features-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .feature-card {
+        max-width: 90%;
+        min-width: unset;
+    }
+}
 }
 /* --- ШАПКА САЙТА --- */
 .header {
